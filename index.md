@@ -1,6 +1,6 @@
 # Политика конфиденциальности / Privacy Policy
 
-_Последнее обновление: 22 ноября 2026 · Last updated: November 22, 2026_
+_Последнее обновление: 13 декабря 2026 · Last updated: December 13, 2026_
 
 ## Русский
 
@@ -17,7 +17,9 @@ _Последнее обновление: 22 ноября 2026 · Last updated: 
 «твоя клякса»), оценки напряжения до и после практики (если вы их отмечаете),
 уровни игр, коллекции и выполненные задания дня в играх, посаженный лес и
 звёздное небо, дни, в которые вы практиковали (для серии дней подряд).
-Виджет «Подышать минуту» хранит, сколько секунд вы дышали с ним сегодня. Эти данные не покидают устройство, кроме системной резервной
+Своя практика (раздел «Своя»): название, текст, ритм дыхания и нарисованная
+вами клякса. Виджеты «Подышать минуту» и «Квадратное дыхание» хранят, сколько
+секунд вы дышали с ними сегодня. Эти данные не покидают устройство, кроме системной резервной
 копии (Google / iCloud), если вы её включили. В веб-версии эти данные хранятся
 в вашем браузере.
 
@@ -98,7 +100,10 @@ Connect (Android) или «Здоровье» (iOS) на вашем устрой
 **Веб-версия.** Поддержать автора можно только в веб-версии, в браузере: по
 ссылкам и реквизитам автора (например, Boosty, Destream, банковский перевод).
 При переходе по таким ссылкам действуют правила и политика конфиденциальности
-соответствующего сервиса; приложение платёжных данных не получает.
+соответствующего сервиса; приложение платёжных данных не получает. Сайт
+веб-версии раздаёт Cloudflare: как любой хостинг, он ведёт технические журналы
+запросов (IP-адрес, время, браузер) для работы и защиты сайта; приложение их не
+читает.
 
 **Реклама, отслеживание и передача третьим лицам** — нет (кроме того, что вы
 включили или отправили сами: отчётов о сбоях, анонимной статистики и
@@ -140,8 +145,9 @@ finished and how many minutes you practiced (after 101 days this becomes
 "your blot"), tension ratings before and after a practice (if you give them),
 game levels, game collections and completed daily tasks, the forest you
 planted and your star sky, the days on which you practiced (for your streak).
-The "Breathe for a minute" widget keeps how many seconds you breathed with it
-today. This data stays on your device, except for the system backup
+Your own practices (the "Your own" section): name, text, breathing rhythm and
+the blot you drew. The "Breathe for a minute" and "Box breathing" widgets keep
+how many seconds you breathed with them today. This data stays on your device, except for the system backup
 (Google / iCloud) if you enabled it. In the web version this data is stored in
 your browser.
 
@@ -218,7 +224,10 @@ pages. It is free and neither requests nor receives payment details.
 **Web version.** Supporting the author is available only in the web version,
 in the browser, via links and payment details (for example Boosty, Destream,
 bank transfer). When you open such links, the rules and privacy policy of that
-service apply; the app does not receive payment details.
+service apply; the app does not receive payment details. The web version is
+served by Cloudflare: like any host, it keeps technical request logs (IP
+address, time, browser) to run and protect the site; the app does not read
+them.
 
 **No ads, no tracking and no sharing with third parties** (apart from what you
 turned on or sent yourself: crash reports, anonymous statistics and messages
